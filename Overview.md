@@ -12,6 +12,7 @@ From an Android perspective the data needed for the presentation:
     * Movie Language
     * Movie Pic
     * Theatre Name
+    * Movie Status
 
 * Restaurants:
     * Restaurant Name
@@ -36,6 +37,7 @@ From an Android perspective the data needed for the presentation:
     * Movie Name
     * Movie Pic
     * Movie Language
+    * Movie Status
     * Show Time  
     * Theatre Name
     * Show-hall Name
