@@ -9,11 +9,11 @@ From an Android perspective the data needed for the presentation:
 ### In At-Glance View(sorted based on recently added)
 
 * Movies:(sort by status*)
-    * Movie Name or Slug
-    * Movie Language
+    * Movie Name
     * Movie Pic
-    * Theatre Name
     * Movie Status
+    * Movie Language
+    * Theatre Name
 
 * Restaurants:
     * Restaurant Name
