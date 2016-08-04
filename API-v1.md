@@ -1,14 +1,31 @@
 ## API Schema
 #### At a Glance View
 * Movies
-    * url  --> api/v1/movies/latest/
-    * data --> language, pic, theatre name 
+    * url  --> api/v1/movie/latest/
+    * data --> name, pic, status, language, theatre
 * Restaurants
-    * url  --> api/v1/restaurants/general
+    * url  --> api/v1/restaurent/general
     * data --> name, pic, ambience
 * Culturals
-    * url  --> api/v1/culturals/latest
+    * url  --> api/v1/cultural/latest
     * data --> name, pic, type
 * Events
-    * url  --> api/v1/events/latest
+    * url  --> api/v1/event/latest
     * data --> name, pic, organiser
+
+---
+
+#### Detail View
+
+* Movies
+    * url  --> api/v1/movie/*movie-id*/detail
+    * data --> name, pic, status, time, theatre, hall, location, landmark, online availability
+* Restaurents
+    * url  --> api/v1/restaurent/*restaurent-id*/detail
+    * data --> name, pic, type, timings, ambience, home-delivery, location, contact-no
+* Culturals
+    * url  --> api/v1/cultural/*cultural-id*/detail
+    * data --> name, pic, main-attraction, event-type, location
+* Events
+    * url  --> api/v1/event/*event-id*/detail
+    * data --> name, pic, organiser, timings, fee, location, contact-no
