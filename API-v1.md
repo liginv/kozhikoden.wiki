@@ -2,16 +2,16 @@
 #### At a Glance View
 * Movies
     * url  --> api/v1/movie/latest/
-    * data --> name, pic, status, language, theatre
+    * data --> name, pic, status, language, theatre, *movie-id*
 * Restaurants
     * url  --> api/v1/restaurent/general
-    * data --> name, pic, ambience
+    * data --> name, pic, ambience, *restaurent-id*
 * Culturals
     * url  --> api/v1/cultural/latest
-    * data --> name, pic, type
+    * data --> name, pic, type, *cultural-id*
 * Events
     * url  --> api/v1/event/latest
-    * data --> name, pic, organiser
+    * data --> name, pic, organiser, *event-id*
 
 ---
 
