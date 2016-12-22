@@ -2,7 +2,7 @@
 #### At a Glance View
 * Movies
     * url  --> api/v1/movie/latest/
-    * data --> name, pic, status, language, theatre, *movie-id*
+    * data --> movie_name, movie_pic, language, theatre, *movie-id*
 * Restaurants
     * url  --> api/v1/restaurent/general
     * data --> name, pic, ambience, *restaurent-id*
